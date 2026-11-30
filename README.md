@@ -75,3 +75,4 @@ mkdir /root/.kube
 # copy the config to the new container
 sudo docker cp ./config-backup k9s:/root/.kube/config
 ```
+
